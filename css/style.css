@@ -1,0 +1,366 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html{
+    scroll-behavior:smooth;
+}
+:root{
+     --primary-color: #A6535B;
+    --secondary-color: #F0D8D3;
+    --accent-color: #C98782;
+    --background-color: #F8F1E7;
+    --text-color: #4B3030;
+    --white-color: #FFFFFF;
+}
+body{
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Georgia, serif;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    background-color:#85464B;
+    box-shadow: 0 3px 12px rgba(75, 48, 48, 0.18);
+    position: relative;
+    z-index: 10;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 5%;
+    gap: 20px;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.logo h2 {
+    color:#FFF5EC;
+    font-size: 21px;
+    letter-spacing: 1px;
+}
+
+.logo p {
+    color:#FFF5EC;
+    font-size: 11px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* NAVIGATION LINKS */
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color:#FFF5EC;
+    font-size: 14px;
+    text-transform: capitalize;
+    transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+    color:#F2C6BE;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* CART AND THEME BUTTON */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#cart-count {
+    color:#FFF5EC;
+    font-weight: bold;
+    white-space: nowrap;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+#theme-toggle {
+    background-color: #FFF5EC;
+    color: #A6535B;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#theme-toggle:hover {
+    background-color: #E8C5BE;
+    color: #85464B;
+}
+
+
+/* SEARCH BAR */
+#search {
+    width: 150px;
+    padding: 9px 14px;
+    border: 1px solid #E8C5BE;
+    border-radius: 20px;
+    outline: none;
+    background-color: #FFF5EC;
+    color: #4B3030;
+    font-size: 13px;
+    transition: 0.3s ease;
+    
+}
+#search:focus {
+    border-color: #E8B0A8;
+    box-shadow: 0 0 5px rgba(242, 198, 190, 0.6);
+}
+
+/* WISHLIST BUTTON */
+.wishlist-btn {
+   background-color: #F8E8E3;
+    color: #85464B;
+    border: 1px solid #E8C5BE;
+    padding: 8px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.wishlist-btn:hover {
+    background-color:#8EC5be;
+    color: #4B3030;
+}
+
+/* NAVIGATION SPACING */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* HOME SECTION */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 6%;
+    min-height: 580px;
+}
+
+/* LEFT SIDE TEXT */
+.hero-content {
+    flex: 1;
+    max-width: 500px;
+}
+
+.welcome-text {
+    color: var(--primary-color);
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    color: var(--primary-color);
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-content h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.greeting {
+    color: var(--accent-color);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.hero-description {
+    font-size: 16px;
+    margin-bottom: 25px;
+    max-width: 450px;
+}
+
+/* EXPLORE BUTTON */
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: var(--text-color);
+}
+
+/* RIGHT SIDE IMAGE COLLAGE */
+.image-collage {
+    flex: 1;
+    max-width: 500px;
+    height: 450px;
+    position: relative;
+}
+
+/* DIAMOND IMAGE FRAMES */
+.diamond {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    overflow: hidden;
+    transform: rotate(45deg);
+    border: 4px solid var(--accent-color);
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(60, 41, 38, 0.2);
+}
+
+.diamond img {
+    width: 145%;
+    height: 145%;
+    object-fit: cover;
+    transform: rotate(-45deg) scale(1.15);
+}
+
+/* DIAMOND ARRANGEMENT */
+.diamond-one {
+    top: 0;
+    left: 150px;
+    z-index: 2;
+}
+
+.diamond-two {
+    top: 135px;
+    left: 0;
+    z-index: 3;
+}
+
+.diamond-three {
+    top: 135px;
+    left: 300px;
+    z-index: 3;
+}
+
+.diamond-four {
+    top: 270px;
+    left: 150px;
+    z-index: 2;
+}
+
+/* TABLET SCREEN */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content {
+        max-width: 600px;
+    }
+
+    .image-collage {
+        width: 460px;
+        max-width: 100%;
+    }
+}
+
+/* MOBILE SCREEN */
+@media (max-width: 500px) {
+    .hero {
+        padding: 40px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content h2 {
+        font-size: 21px;
+    }
+
+    .image-collage {
+        transform: scale(0.75);
+        transform-origin: top center;
+        margin-bottom: -90px;
+    }
+}
+
+/* ELEGANT HOME DESIGN */
+
+.hero {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 6%;
+    min-height: 580px;
+    background-image: linear-gradient(rgba(248, 241, 231, 0.75), rgba(248, 241, 231, 0.75)), url("../images/home-bag.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    );
+    overflow: hidden;
+    position: relative;
+}
+
+.welcome-text {
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    line-height: 1.2;
+    text-shadow: 1px 2px 2px rgba(60, 41, 38, 0.08);
+}
+
+.hero-content h2 {
+    color: #B99A70;
+    font-style: italic;
+}
+
+.diamond {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.diamond:hover {
+    transform: rotate(45deg) scale(1.06);
+    box-shadow: 0 10px 25px rgba(60, 41, 38, 0.25);
+}
+
+.btn {
+    box-shadow: 0 5px 12px rgba(132, 63, 53, 0.2);
+    letter-spacing: 0.5px;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}

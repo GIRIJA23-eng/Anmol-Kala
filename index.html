@@ -25,6 +25,14 @@
                 <li><a href="#contact">contact</a></li>
             </ul>
             <div class="nav-actions">
+                <input
+                    type="search"
+                    id="search"
+                    placeholder="Search products..."
+                >
+                <button class="wishlist-btn" type="button">
+                    ♡ Wishlist(<span id="wishlist-count">0</span>)
+                </button>
                 <span id="cart-count">Cart(0)</span>
                 <button id="theme-toggle" type="button">
                     Toggle Theme
@@ -37,23 +45,73 @@
     <main>
         <section id="home" class="hero">
             <div class="hero-content">
-                <p class="welcome-text">welcome to our creative world</p>
-                <p id="greeting" class="greeting"></p>
-                <h1>Anmol Kala</h1>
+                <p class="welcome-text">WELCOME TO ANMOL KALA</p>
+                <h1>Art Made With Love</h1>
                 <h2>Pricessless Art.Timeless Emotion.</h2>
-                <p>Every cration tells a story.</p>
+                <p id="greeting" class="greeting"></p>
+                <p class="hero-description">
+                Discover beautiful handmade creations,
+                crafted with love, creativity and care.
+                Every creation tells a unique story.
+                </p>
+
                 <a href="#products" class="btn">
                     Explore Collection →
                 </a>
-            
-            </div> 
-            <div class="hero-image">
-                <img src="images/hero.png" alt="Beautiful handmade crochet flower bouquet by Anmol Kala"> 
-                <p>Every detail holds an emotion</p>
-                
-            </div>  
+            </div>
+            <div class="image-collage">
+
+                <div class="diamond diamond-one">
+                    <img src="images/letter.png" alt="Handmade flower bouquet">
+                </div>
+
+                <div class="diamond diamond-two">
+                    <img src="images/bouquet.png" alt="Handmade art">
+                </div>
+
+                <div class="diamond diamond-three">
+                    <img src="images/keychain.png" alt="Handcrafted floral art">
+                </div>
+
+                <div class="diamond diamond-four">
+                    <img src="images/napkin.png" alt="Creative handmade collection">
+                </div>
+
+            </div>
         </section>
+        <section id="about" class="about">
+            <div class="about-content">
+                <p class="section-subtitle">GET TO KNOW US</p>
+
+                <h2>Our Story</h2>
+
+                <p>
+                    Welcome to Anmol Kala, where creativity meets craftsmanship.
+                    We create beautiful handmade products with love, patience
+                    and attention to detail. Every creation is made to bring
+                    happiness and make special moments memorable.
+                </p>
+
+                <h3>Our Passion</h3>
+
+                <p>
+                    We believe handmade art carries a special emotion.
+                    Our passion is to turn simple materials into beautiful
+                    creations that tell a story.
+                </p>
+
+                <h3>Why Choose Us?</h3>
+
+                <ul>
+                    <li>Unique handmade creations</li>
+                    <li>Made with love and care</li>
+                    <li>Creative and thoughtful designs</li>
+                    <li>Special gifts for memorable moments</li>
+                </ul>
+            </div>
+        </section>
+
     </main>
-<script src="js/script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
