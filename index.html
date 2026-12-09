@@ -4,43 +4,56 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anmol Kala|Pricessless Art</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="images/logo.png">
 </head>
 <body>
     <header>
         <nav class="navbar">
             <div class="logo">
-                <img src="image/logo.png" alt="Anmol Kala Logo">
+                <img src="images/logo.png" alt="Anmol Kala Logo">
                 <div>
                     <h2>ANMOL KALA</h2>
                     <p>Pricesless Art</p>
                 </div>
             </div>
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#products">Products</a></li>
+                <li><a href="#home">home</a></li>
+                <li><a href="#about">about</a></li>
+                <li><a href="#products">products</a></li>
                 <li><a href="#studio">Our Studio</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact">contact</a></li>
             </ul>
+            <div class="nav-actions">
+                <span id="cart-count">Cart(0)</span>
+                <button id="theme-toggle" type="button">
+                    Toggle Theme
+                </button>
+            </div>
 
 
         </nav>
     </header>
     <main>
-        <section id="Home" class="hero">
+        <section id="home" class="hero">
             <div class="hero-content">
                 <p class="welcome-text">welcome to our creative world</p>
+                <p id="greeting" class="greeting"></p>
                 <h1>Anmol Kala</h1>
                 <h2>Pricessless Art.Timeless Emotion.</h2>
                 <p>Every cration tells a story.</p>
-                <p>Every detail holds an emotion</p>
+                <a href="#products" class="btn">
+                    Explore Collection →
+                </a>
+            
             </div> 
             <div class="hero-image">
-                <img src="images/hero.jpg" alt="Beautiful handmade crafts by Anmol Kala"> 
+                <img src="images/hero.png" alt="Beautiful handmade crochet flower bouquet by Anmol Kala"> 
+                <p>Every detail holds an emotion</p>
+                
             </div>  
         </section>
     </main>
-    
+<script src="js/script.js"></script>
 </body>
 </html>
