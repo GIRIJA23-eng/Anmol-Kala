@@ -71,7 +71,7 @@ header {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 28px;
+    gap: 22px;
     list-style: none;
 }
 
@@ -116,6 +116,13 @@ header {
 #theme-toggle:hover {
     background-color: #E8C5BE;
     color: #85464B;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 65px;
 }
 
 
@@ -325,9 +332,6 @@ header {
     background-image: linear-gradient(rgba(248, 241, 231, 0.75), rgba(248, 241, 231, 0.75)), url("../images/home-bag.png");
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
-    );
-    overflow: hidden;
     position: relative;
 }
 
@@ -364,3 +368,363 @@ header {
 .btn:hover {
     transform: translateY(-3px);
 }
+.about-image {
+    width: 380px;
+    height: 430px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border: 12px solid #FFFDF8;
+    border-radius: 18px;
+    outline: 2px solid  #B98A68;
+    outline-offset: 2px;
+    box-shadow: 0 10px 30px rgba(75, 48, 48, 0.20);
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+.about {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 65px;
+    padding: 70px 7%;
+
+    background:linear-gradient(
+        135deg,
+        #F8EBDD,
+        #F1DDCF,
+        #EAD2C7
+    );
+    color: #49302d;
+}
+.about h2,h3{
+    color: #702f3d;
+}
+
+    
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    min-height: 100vh;
+}
+.hero {
+    width: 100%;
+    min-height: 100vh;
+}
+.about-content .section-subtitle {
+    color:#702F3D;
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+.products{
+    min-height: 100vh;
+    padding: 80px 7%;
+    background: #F8EBDD;
+    color: #4B3030;
+
+}
+.products-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.products-heading .section-subtitle {
+    color: #702F3D;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+.products-heading h2 {
+    color: #702F3D;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+.products-heading p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.product-card {
+    background: #FFFDF8;
+    border: 2px solid #D8B995;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(75, 48, 48, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(75, 48, 48, 0.20);
+}
+
+.product-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-card h3 {
+    color: #702F3D;
+    font-size: 22px;
+    margin: 18px 10px 10px;
+}
+
+.product-card p {
+    color: #5B4540;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0 18px 12px;
+}
+
+.product-card .price {
+    color: #A6535B;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.product-card button {
+    background: #85464B;
+    color: #FFF5EC;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.product-card button:hover {
+    background: #702F3D;
+}
+
+/* PRICING SECTION */
+.pricing {
+    min-height: 100vh;
+    padding: 80px 7%;
+    background: #F1E3D2;
+    color: #4B3030;
+}
+
+.pricing-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.pricing-heading .section-subtitle {
+    color: #702F3D;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.pricing-heading h2 {
+    color: #702F3D;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.pricing-heading p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.pricing-table-container {
+    max-width: 950px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 2px solid #B98A68;
+    box-shadow: 0 8px 20px rgba(75, 48, 48, 0.12);
+}
+
+.pricing-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #FFFDF8;
+    text-align: center;
+}
+
+.pricing-table caption {
+    background: #85464B;
+    color: #FFF5EC;
+    padding: 18px;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.pricing-table th {
+    background: #702F3D;
+    color: #FFF5EC;
+    padding: 18px;
+    font-size: 16px;
+}
+
+.pricing-table td {
+    padding: 18px;
+    font-size: 16px;
+    border-bottom: 1px solid #E5D2BE;
+}
+
+.pricing-table tbody tr:nth-child(even) {
+    background: #F8EBDD;
+}
+
+.pricing-table tbody tr:hover {
+    background: #F0D8D3;
+}
+
+.pricing-table td:last-child {
+    color: #A6535B;
+    font-weight: bold;
+}
+.contact {
+    min-height: 100vh;
+    padding: 80px 7%;
+    background: #F1E3D2;
+    color: #4B3030;
+}
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.contact-heading .section-subtitle {
+    color: #702F3D;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.contact-heading h2 {
+    color: #702F3D;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.contact-heading p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.contact-info {
+    flex: 1;
+}
+
+.contact-info h3 {
+    color: #702F3D;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.contact-form {
+    flex: 1;
+    background: #FFFDF8;
+    padding: 35px;
+    border: 2px solid #D8B995;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(75, 48, 48, 0.12);
+}
+
+.contact-form label {
+    display: block;
+    color: #702F3D;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #C9A98B;
+    border-radius: 6px;
+    background: #F8F1E7;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #85464B;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    background: #85464B;
+    color: #FFF5EC;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #702F3D;
+}
+.cart-btn {
+    background: #FFF5EC;
+    color: #702F3D;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+

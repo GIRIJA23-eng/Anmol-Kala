@@ -21,7 +21,8 @@
                 <li><a href="#home">home</a></li>
                 <li><a href="#about">about</a></li>
                 <li><a href="#products">products</a></li>
-                <li><a href="#studio">Our Studio</a></li>
+                <li><a href="#pricing">pricing</a></li>
+                <li><a href="#find us">find us</a></li>
                 <li><a href="#contact">contact</a></li>
             </ul>
             <div class="nav-actions">
@@ -33,7 +34,9 @@
                 <button class="wishlist-btn" type="button">
                     ♡ Wishlist(<span id="wishlist-count">0</span>)
                 </button>
-                <span id="cart-count">Cart(0)</span>
+                <button class="cart-btn" type="button">
+                    Cart(0)
+                </button>
                 <button id="theme-toggle" type="button">
                     Toggle Theme
                 </button>
@@ -80,6 +83,11 @@
             </div>
         </section>
         <section id="about" class="about">
+            <div class="about-image">
+                <img src="images/about-embroidary.png"
+                    alt="Burgundy floral handmade embroidery">
+            </div>
+
             <div class="about-content">
                 <p class="section-subtitle">GET TO KNOW US</p>
 
@@ -108,6 +116,119 @@
                     <li>Creative and thoughtful designs</li>
                     <li>Special gifts for memorable moments</li>
                 </ul>
+                <h3>How It Works</h3>
+
+                <ol>
+                    <li>Choose your favourite creation.</li>
+                    <li>Place your order through our enquiry form.</li>
+                    <li>Receive your handmade creation.</li>
+                </ol>
+            </div>
+        </section >
+        <section id="products" class="products">
+            <div class="products-heading">
+                <p class="section-subtitle">OUR COLLECTION</p>
+                <h2>Handmade Creations</h2>
+                <p>Explore our beautiful handmade creations, crafted with love and care.</p>
+            </div>
+            <div class="products-container" id="products-container"></div>
+
+
+        </section >
+        <section id="pricing" class="pricing">
+            <div class="pricing-heading">
+                <p class="section-subtitle">OUR PRICE LIST</p>
+                <h2>Crafts & Pricing</h2>
+                <p>Beautiful handmade creations at lovely prices.</p>
+            </div>
+            <div class="pricing-table-container">
+                <table class="pricing-table">
+                    <caption>ANMOL KALA - PRODUCT PRICE LIST</caption>
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Product Name</th>
+                            <th>Category</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Woollen Bouquet</td>
+                            <td>Wool Art</td>
+                            <td>₹499</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Thread Art Napkin</td>
+                            <td>Thread Art</td>
+                            <td>₹299</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>Handwritten Letter</td>
+                            <td>Vintage Art</td>
+                            <td>₹199</td>
+                        </tr>
+
+                        <tr>
+                            <td>4</td>
+                            <td>Woollen Keychain</td>
+                            <td>Wool Art</td>
+                            <td>₹149</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Handmade Greeting Card</td>
+                            <td>Paper Art</td>
+                            <td>₹199</td>
+                        </tr>
+
+                        <tr>
+                            <td>6</td>
+                            <td>Floral Embroidery</td>
+                            <td>Embroidery Art</td>
+                            <td>₹399</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section >
+        <section id="find us" class="find us">
+
+
+        </section>
+        <section id="contact" class="contact">
+            <div class="contact-heading">
+                <p class="section-subtitle">GET IN TOUCH</p>
+                <h2>Contact Us</h2>
+                <p>Have a question or want to order something special? 
+                    We'd love to hear from you!</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>Every handmade creation begins with an idea.
+                        Share your thoughts with us!</p>
+                    <p><strong>Email:</strong>boddetigirija@gmail.com</p>
+                    <p><strong>Instagram:</strong> @anmol_kala</p>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name"
+                        placeholder="Enter your name" required>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email"
+                        placeholder="Enter your email" required>
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="5"
+                        placeholder="Write your message..." required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
             </div>
         </section>
 
