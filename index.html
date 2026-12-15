@@ -22,7 +22,7 @@
                 <li><a href="#about">about</a></li>
                 <li><a href="#products">products</a></li>
                 <li><a href="#pricing">pricing</a></li>
-                <li><a href="#find us">find us</a></li>
+                <li><a href="#find-us">find us</a></li>
                 <li><a href="#contact">contact</a></li>
             </ul>
             <div class="nav-actions">
@@ -35,7 +35,7 @@
                     ♡ Wishlist(<span id="wishlist-count">0</span>)
                 </button>
                 <button class="cart-btn" type="button">
-                    Cart(0)
+                    <span id="cart-count">Cart(0)</span>
                 </button>
                 <button id="theme-toggle" type="button">
                     Toggle Theme
@@ -82,7 +82,7 @@
 
             </div>
         </section>
-        <section id="about" class="about">
+        <section id="about" class="about"> 
             <div class="about-image">
                 <img src="images/about-embroidary.png"
                     alt="Burgundy floral handmade embroidery">
@@ -196,10 +196,24 @@
                 </table>
             </div>
         </section >
-        <section id="find us" class="find us">
+        
+        <section id="find-us" class="find-us">
 
+            <div class="find-heading">
+                <p class="section-subtitle">EXPLORE OUR WORLD</p>
+                <h2>Watch Us Create</h2>
+                <p>Discover the beauty of handmade art and creativity.</p>
+            </div>
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/TYvcPgtlDec"
+                    title="Anmol Kala Handmade Craft Video"
+                    allowfullscreen>
+                </iframe>
+            </div>
 
         </section>
+
         <section id="contact" class="contact">
             <div class="contact-heading">
                 <p class="section-subtitle">GET IN TOUCH</p>
@@ -212,11 +226,18 @@
                     <h3>Let's Connect</h3>
                     <p>Every handmade creation begins with an idea.
                         Share your thoughts with us!</p>
-                    <p><strong>Email:</strong>boddetigirija@gmail.com</p>
-                    <p><strong>Instagram:</strong> @anmol_kala</p>
+                    <p><strong>Email:</strong>
+                        <a href="mailto:boddetigirija@gmail.com">
+                            boddetigirija@gmail.com</a>
+                    </p>
+                    <p><strong>Instagram:</strong>
+                         @anmol_kala</p>
                 </div>
 
-                <form class="contact-form" id="contact-form">
+                <form class="contact-form" id="contact-form"
+                    action="mailto:boddetigirija@gmail.com"
+                    method="post"
+                    enctype="text/plain">
                     <label for="name">Your Name</label>
                     <input type="text" id="name" name="name"
                         placeholder="Enter your name" required>
@@ -232,7 +253,23 @@
             </div>
         </section>
 
+        <footer class="footer">
+
+            <h2>ANMOL KALA</h2>
+
+            <p>Priceless Art. Timeless Emotion.</p>
+
+            <p>
+                © <span id="current-year"></span> Anmol Kala.
+                All Rights Reserved.
+            </p>
+
+            <a href="#home" class="back-to-top">Back to Top ↑</a>
+
+        </footer>
+
+
     </main>
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 </body>
 </html>
