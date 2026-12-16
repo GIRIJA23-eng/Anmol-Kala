@@ -6,6 +6,16 @@
     <title>Anmol Kala|Pricessless Art</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="icon" type="image/png" href="images/logo.png">
+    <style>
+    .music-section {
+        text-align: center;
+    }
+    </style>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+   <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
 </head>
 <body>
     <header>
@@ -14,16 +24,44 @@
                 <img src="images/logo.png" alt="Anmol Kala Logo">
                 <div>
                     <h2>ANMOL KALA</h2>
-                    <p>Pricesless Art</p>
+                    <p>
+                        <i class="fa-solid fa-heart"></i>
+                        Priceless Art
+                    </p>
                 </div>
             </div>
             <ul class="nav-links">
-                <li><a href="#home">home</a></li>
-                <li><a href="#about">about</a></li>
-                <li><a href="#products">products</a></li>
-                <li><a href="#pricing">pricing</a></li>
-                <li><a href="#find-us">find us</a></li>
-                <li><a href="#contact">contact</a></li>
+                <li>
+                    <a href="#home">
+                        <i class="fa-solid fa-house"></i> Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about">
+                        <i class="fa-solid fa-circle-info"></i> About
+                    </a>
+                </li>
+                <li>
+                    <a href="#products">
+                        <i class="fa-solid fa-bag-shopping"></i> Products
+                    </a>
+                </li>
+                <li>
+                    <a href="#pricing">
+                        <i class="fa-solid fa-tags"></i> Pricing
+                    </a>
+                </li>
+                <li>
+                    <a href="#find-us">
+                        <i class="fa-solid fa-location-dot"></i> Find Us
+                    </a>
+                </li>
+                <li>
+                    <a href="#contact">
+                        <i class="fa-solid fa-envelope"></i> Contact
+                    </a>
+                </li>
             </ul>
             <div class="nav-actions">
                 <input
@@ -49,7 +87,9 @@
         <section id="home" class="hero">
             <div class="hero-content">
                 <p class="welcome-text">WELCOME TO ANMOL KALA</p>
-                <h1>Art Made With Love</h1>
+                <h1 class="animate__animated animate__fadeIn">
+                    Art Made With Love
+                </h1>
                 <h2>Pricessless Art.Timeless Emotion.</h2>
                 <p id="greeting" class="greeting"></p>
                 <p class="hero-description">
@@ -61,7 +101,18 @@
                 <a href="#products" class="btn">
                     Explore Collection →
                 </a>
+                <div class="welcome-buttons">
+                <button type="button"
+                    onclick="alert('Welcome to Anmol Kala!')">
+                    Welcome Message
+                </button>
+
+                <button type="button" id="welcome-btn">
+                    Personalized Welcome
+                </button>
             </div>
+            </div>
+            
             <div class="image-collage">
 
                 <div class="diamond diamond-one">
@@ -208,13 +259,51 @@
                 <iframe
                     src="https://www.youtube.com/embed/TYvcPgtlDec"
                     title="Anmol Kala Handmade Craft Video"
+                    loading="lazy"
                     allowfullscreen>
                 </iframe>
             </div>
 
         </section>
 
-        <section id="contact" class="contact">
+       
+        <section class="music-section">
+            <h2 style="color: #A6535B;">Enjoy Our Music</h2>
+            <p>Relax and enjoy some peaceful music while exploring our handmade creations.</p>
+            <audio id="backgroundMusic" controls>
+                <source src="audio/craft-music.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+            <button type="button" id="music-toggle">
+                Music On
+            </button>
+        </section>
+        <section class="video-section">
+
+            <h2>Watch Our Craft Making</h2>
+
+            <p>Discover the creativity behind our handmade creations.</p>
+
+            <video controls width="600" poster="images/hero.png">
+                <source src="videos/craft-making.mp4" type="video/mp4">
+                Your browser does not support the video element.
+            </video>
+
+        </section>
+        <section class="location-section">
+
+            <h2>Find Our Location</h2>
+
+            <iframe
+                src="https://www.google.com/maps?q=Vijayawada&output=embed"
+                title="Anmol Kala Location Map"
+                width="600"
+                height="350"
+                loading="lazy">
+            </iframe>
+
+        </section>
+         <section id="contact" class="contact">
             <div class="contact-heading">
                 <p class="section-subtitle">GET IN TOUCH</p>
                 <h2>Contact Us</h2>
@@ -252,24 +341,50 @@
                 </form>
             </div>
         </section>
-
         <footer class="footer">
 
-            <h2>ANMOL KALA</h2>
+            <div class="footer-container">
 
-            <p>Priceless Art. Timeless Emotion.</p>
+                <div class="footer-brand">
+                    <h2>ANMOL KALA</h2>
+                    <p>Priceless Art. Timeless Emotion.</p>
+                    <p class="footer-description">
+                        Handmade creations crafted with love,
+                        creativity and care.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="#home">Home</a>
+                    <a href="#about">About Us</a>
+                    <a href="#products">Our Collection</a>
+                    <a href="#contact">Contact</a>
+                </div>
 
-            <p>
-                © <span id="current-year"></span> Anmol Kala.
-                All Rights Reserved.
-            </p>
+                <div class="footer-contact">
+                    <h3>Get In Touch</h3>
+                    <p>Have something special in mind?</p>
+                    <a href="#contact">Contact Us</a>
+                </div>
 
-            <a href="#home" class="back-to-top">Back to Top ↑</a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    © <span id="current-year"></span> Anmol Kala.
+                    All Rights Reserved.
+                </p>
+
+                <a href="#home" class="back-to-top">
+                    Back to Top ↑
+                </a>
+            </div>
 
         </footer>
-
-
     </main>
-<script src="script.js" defer></script>
+<script src="js/script.js" defer></script>
+<script>
+    console.log("Welcome to Anmol Kala!");
+</script>
 </body>
 </html>

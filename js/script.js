@@ -52,10 +52,14 @@ function displayProducts(productList) {
             <h3>${product.name}</h3>
             <p>${product.description}</p>
             <div class="price">${product.price}</div>
-            <button onclick="addToCart('${product.name}')">
+            <button type="button" class="add-to-cart-btn">
                 Add to Cart
             </button>
         `;
+
+        card.querySelector(".add-to-cart-btn").addEventListener("click", function() {
+            addToCart(product.name);
+        });
 
         productsContainer.appendChild(card);
     });
@@ -139,19 +143,6 @@ contactForm.addEventListener("submit", function(event) {
 
     alert("Opening your email application...");
 });
-
-// WELCOME MESSAGE
-if (!sessionStorage.getItem("visited")) {
-    alert("Welcome to Anmol Kala!");
-
-    const visitorName = prompt("What is your name?");
-
-    if (visitorName) {
-        alert("Welcome, " + visitorName + "! Enjoy exploring Anmol Kala.");
-    }
-
-    sessionStorage.setItem("visited", "true");
-}
 // TIME-BASED GREETING
 const greeting = document.getElementById("greeting");
 const hour = new Date().getHours();
@@ -163,3 +154,32 @@ if (hour < 12) {
 } else {
     greeting.textContent = "Good Evening!";
 }
+const backgroundMusic = document.getElementById("backgroundMusic");
+const musicToggle = document.getElementById("music-toggle");
+
+musicToggle.addEventListener("click", function() {
+
+    if (backgroundMusic.paused) {
+        backgroundMusic.play();
+        musicToggle.textContent = "Music Off";
+    } else {
+        backgroundMusic.pause();
+        musicToggle.textContent = "Music On";
+    }
+
+});
+// PERSONALIZED WELCOME MESSAGE
+const welcomeButton = document.getElementById("welcome-btn");
+
+welcomeButton.addEventListener("click", function() {
+    const visitorName = prompt("What is your name?");
+
+    if (visitorName && visitorName.trim().length >= 2) {
+        alert("Welcome, " + visitorName.trim() +
+              "! Enjoy exploring Anmol Kala.");
+    }
+    else if (visitorName !== null) {
+        alert("Please enter a valid name.");
+    }
+});
+console.log("Personalized Welcome button found:", welcomeButton);
